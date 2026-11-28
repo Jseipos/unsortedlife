@@ -1001,6 +1001,37 @@
      "amazon_list": "https://www.amazon.com/hz/wishlist/ls/2FQRVE97SPLP5?tag=unsortedlif08-20",
      "items": [
       {
+       "name": "Play-Doh Blooms garden flower bouquet kit (the big one)",
+       "short": "Blooms large bouquet",
+       "note": "Saw it at Target and stood there longer than I meant to. A flower bouquet she makes herself and keeps. For the mom who needs a quiet hour.",
+       "url": "https://www.amazon.com/dp/B0GHMMQR4S?tag=unsortedlif08-20",
+       "photo": "Bloomslarge_a.HEIC",
+       "match": [
+        "bloomslarge",
+        "blooms large"
+       ]
+      },
+      {
+       "name": "Play-Doh Blooms Wildflower petite bouquet",
+       "short": "Wildflower petite",
+       "note": "The small version, for a stocking or a mom who wants to try one first.",
+       "url": "https://www.amazon.com/dp/B0GJQLYG88?tag=unsortedlif08-20",
+       "photo": "Bloomslarge_a.HEIC",
+       "match": [
+        "wildflower"
+       ]
+      },
+      {
+       "name": "Play-Doh Blooms Rosy petite bouquet",
+       "short": "Rosy petite",
+       "note": "Same kit in roses. Pick by her kitchen, not by the box.",
+       "url": "https://www.amazon.com/dp/B0GJR6WHW1?tag=unsortedlif08-20",
+       "photo": "Bloomslarge_a.HEIC",
+       "match": [
+        "rosy"
+       ]
+      },
+      {
        "name": "Kendra Scott Lee drop earrings",
        "short": "Kendra Scott earrings",
        "note": "The safe splurge. She has seen them on someone and said nothing.",
@@ -1151,7 +1182,7 @@
        ]
       }
      ],
-     "limit": 6,
+     "limit": 8,
      "cover": "mom gift guide.PNG"
     },
     {
