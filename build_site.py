@@ -125,6 +125,10 @@ h3{{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-style:ital
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}}
 .card img{{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--line)}}
+.imglink{{display:block;line-height:0}}
+.imglink:hover img,.imglink:hover .tile{{filter:brightness(1.04)}}
+.card.group.portrait .imglink{{height:100%}}
+.card.group.portrait .imglink img{{height:100%;object-fit:cover}}
 .body{{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}}
 .name{{font-weight:700;line-height:1.3}}
 .note{{font-size:14px;color:var(--muted);flex:1}}
@@ -180,7 +184,10 @@ def render_section(sec):
     if lst.get("cover"):
         cov = ensure_photo({"photo": lst["cover"], "match": []})
         if cov:
-            parts.append(f'<img class="cover" src="{cov}" alt="{html.escape(lst["title"])}, illustrated gift guide" loading="lazy">')
+            cimg = f'<img class="cover" src="{cov}" alt="{html.escape(lst["title"])}, illustrated gift guide" loading="lazy">'
+            if lst.get("amazon_list"):
+                cimg = f'<a href="{html.escape(lst["amazon_list"])}" rel="nofollow sponsored noopener" target="_blank" aria-label="{html.escape(lst["title"])}, the whole list on Amazon">{cimg}</a>'
+            parts.append(cimg)
     if lst.get("amazon_list"):
         parts.append(f'<p class="listbtn"><a class="btn alt" href="{html.escape(lst["amazon_list"])}" rel="nofollow sponsored noopener" target="_blank">See the whole list on Amazon, with photos #ad</a></p>')
     if not lst["items"]:
@@ -205,6 +212,8 @@ def render_section(sec):
             if len(items) == 1:
                 it = items[0]
                 img = f'<img src="{photo}" alt="{html.escape(it["name"])}, my own photo" loading="lazy">' if photo else (f'<div class="tile" aria-hidden="true"><span>{html.escape(it.get("short") or it["name"])}</span></div>' if lst.get("wishlist") else "")
+                if img:   # the photo or tile is a link too, same destination as the button
+                    img = f'<a class="imglink" href="{html.escape(it["url"])}" rel="nofollow sponsored noopener" target="_blank" aria-label="{html.escape(it["name"])} on Amazon">{img}</a>'
                 parts.append(
                     f'<article class="card" id="{slug(it.get("short") or it["name"])}">{img}<div class="body"><div class="name">{html.escape(it["name"])}</div>'
                     f'<div class="note">{html.escape(it["note"])}</div>'
@@ -224,7 +233,8 @@ def render_section(sec):
                         cls += " portrait"   # tall photo: image left, product rows stacked on the right
                 except Exception:
                     pass
-                parts.append(f'<article class="{cls}"><img src="{photo}" alt="{html.escape(alt)}, my own photo" loading="lazy"><div class="body">{rows}</div></article>')
+                gurl = lst.get("amazon_list") or items[0]["url"]
+                parts.append(f'<article class="{cls}"><a class="imglink" href="{html.escape(gurl)}" rel="nofollow sponsored noopener" target="_blank" aria-label="{html.escape(alt)} on Amazon"><img src="{photo}" alt="{html.escape(alt)}, my own photo" loading="lazy"></a><div class="body">{rows}</div></article>')
         parts.append('</div>')
     parts.append('</div>')
   parts.append('</section>')
