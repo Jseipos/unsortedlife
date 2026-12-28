@@ -1,7 +1,8 @@
 {
  "site": {
   "title": "The Unsorted Life",
-  "lead_section": "gifts",
+  "lead_section": "organization",
+  "lead_list": "bathroom",
   "tagline": "Single mom, veteran, AuDHD. Building a life that feels like mine, no matter how imperfect it gets. Real products, real chaos, no performance.",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases. Every link below is an Amazon affiliate link. Everything here is something I own and use, and I say so when it didn't work.",
   "links": [
@@ -23,7 +24,30 @@
    }
   ],
   "start_here": "Start here",
-  "start_here_intro": "If you only look at four things: the crate that is still standing, the snack she would order herself, the pumpkin butter that ended begging at dinner, and the mop that made the kitchen floor a ten-minute job."
+  "start_here_intro": "If you only look at four things: the crate that is still standing, the snack she would order herself, the pumpkin butter that ended begging at dinner, and the mop that made the kitchen floor a ten-minute job.",
+  "featured_title": "Featured",
+  "featured": [
+   {"short": "Blooms large bouquet", "topic": "Gifts for her", "caption": "A flower bouquet she makes herself and keeps", "btn": "Blooms bouquet"},
+   {"short": "Clear bins with bamboo lids, 4 pack", "topic": "Bathroom", "caption": "For what I need to see without opening", "btn": "Clear bins"},
+   {"short": "Crate", "topic": "Puppy", "caption": "The crate that is still standing", "btn": "Crate"},
+   {"short": "CrossWave", "topic": "Cleaning", "caption": "The mop that made the kitchen floor a ten-minute job", "btn": "CrossWave"}
+  ],
+  "home_spots_title": "Pick a spot",
+  "home_spots_intro": "Real rooms, open bins, no before-and-after theater.",
+  "home_spots": [
+   {"list": "bathroom"},
+   {"list": "cleaning", "photo_of": "Dawn Powerwash"},
+   {"list": "puppy-gear", "photo_of": "Car seat"},
+   {"list": "kitchen"}
+  ],
+  "videos_title": "As seen in my videos",
+  "videos_intro": "Saw it in a short or a pin? It's here.",
+  "videos": [
+   {"title": "Air vent cleaning without a ladder: 4 tools", "short": "Dual action wipes", "btn": "The wipes"},
+   {"title": "Puppy treats: 2 we stopped buying", "short": "Liver treats", "btn": "Liver treats"},
+   {"title": "Over the door stuffed animal storage for a small kid room", "short": "Door organizer", "btn": "Door organizer"},
+   {"title": "Rolling garment rack for people whose clean laundry lives on the guest bed", "short": "Garment rack", "btn": "Garment rack"}
+  ]
  },
  "sections": [
   {
@@ -197,13 +221,10 @@
       {
        "name": "Harvest Moon hide-free puffed peanut butter strips",
        "short": "Puffed PB strips",
-       "note": "Not on Amazon as far as I can find; photo kept for the shorts.",
+       "note": "Not on Amazon (confirmed Dec 2026), so no link and no card; photo kept in the inbox for the shorts.",
        "url": "",
        "photo": "",
-       "match": [
-        "harvest moon",
-        "puffed"
-       ]
+       "match": []
       },
       {
        "name": "Woof LickWells pumpkin butter",
@@ -314,10 +335,29 @@
        "match": [
         "kradle"
        ]
+      },
+      {
+       "name": "Top Paw leave-in conditioner",
+       "short": "Top Paw leave-in",
+       "note": "Not on Amazon (PetSmart house brand, confirmed Dec 2026), so no link and no card; photo top paw leave in_a.jpeg kept in the inbox for a non-affiliate filler post.",
+       "url": "",
+       "photo": "",
+       "match": []
+      },
+      {
+       "name": "L LOHAS plug-in night lights with dimmer, two pack",
+       "note": "One in the hall, one by the back door over the dog bowl, so we can see to go out to potty and to get water. The dimmer sets the right brightness for each spot.",
+       "url": "https://www.amazon.com/dp/B0B3XMTRHN?tag=unsortedlif08-20",
+       "photo": "",
+       "match": [
+        "night light"
+       ],
+       "short": "Night light"
       }
      ]
     }
-   ]
+   ],
+   "pin": "img/pin-puppy.jpg"
   },
   {
    "slug": "organization",
@@ -464,6 +504,17 @@
         "duck"
        ],
        "short": "Shelf laminate"
+      },
+      {
+       "name": "Silver suction hook",
+       "note": "In the pantry I put in the coat closet by the front door. For my daughter's book bag, to get it off the bench.",
+       "url": "https://www.amazon.com/dp/B0FB881Y8D?tag=unsortedlif08-20",
+       "photo": "",
+       "match": [
+        "suction hook",
+        "suction"
+       ],
+       "short": "Suction hook"
       }
      ]
     },
@@ -554,6 +605,16 @@
         "facewash",
         "evereden"
        ]
+      },
+      {
+       "name": "Mucinex Children's cold medicine",
+       "short": "Mucinex kids",
+       "note": "The ONLY medicine my kid willingly takes for colds.",
+       "url": "https://www.amazon.com/dp/B0H1DSWNXS?tag=unsortedlif08-20",
+       "photo": "mucinex kids_a.jpeg",
+       "match": [
+        "mucinex"
+       ]
       }
      ]
     },
@@ -641,6 +702,19 @@
         "lonchdan"
        ],
        "short": "Door organizer"
+      },
+      {
+       "name": "MAXYOYO giant bean bag chair bed, folds to a floor mattress",
+       "note": "Great for when she has sleepovers. Lives in its sack in her room the rest of the time.",
+       "url": "https://www.amazon.com/dp/B0DZT18PHW?tag=unsortedlif08-20",
+       "photo": "",
+       "match": [
+        "bean bag",
+        "beanbag",
+        "bed in a bag",
+        "sleepover"
+       ],
+       "short": "Bean bag bed"
       }
      ]
     },
@@ -715,7 +789,8 @@
       }
      ]
     }
-   ]
+   ],
+   "pin": "img/pin-home.jpg"
   },
   {
    "slug": "gifts",
@@ -1183,7 +1258,8 @@
       }
      ],
      "limit": 8,
-     "cover": "mom gift guide.PNG"
+     "cover": "mom gift guide.PNG",
+     "photo_title": "From the mom list: Play-Doh Blooms"
     },
     {
      "slug": "dad-list",
@@ -1258,7 +1334,7 @@
     },
     {
      "slug": "my-list",
-     "title": "What's on my Christmas list",
+     "title": "What's on my own list",
      "intro": "",
      "items": [
       {
@@ -1314,9 +1390,11 @@
      ],
      "wishlist": true,
      "amazon_list": "https://www.amazon.com/hz/wishlist/ls/2LGSMI851HUT2?tag=unsortedlif08-20",
-     "limit": 6
+     "limit": 6,
+     "cover": "my own list cover.png"
     }
-   ]
+   ],
+   "pin": "img/pin-gifts.jpg"
   }
  ]
 }
