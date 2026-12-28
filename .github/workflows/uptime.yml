@@ -1,0 +1,58 @@
+name: Link page uptime check
+
+# Runs every morning at 7:23 am Eastern (11:23 UTC; 6:23 am during daylight time),
+# and can be run by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the live page
+        id: check
+        run: python3 check_uptime.py
+        continue-on-error: true
+
+      # When the page is down: open an issue (or comment on the open one) so
+      # GitHub emails you, then fail the run so it shows red in Actions.
+      - name: Report outage
+        if: steps.check.outputs.up != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ steps.check.outputs.report }}
+        run: |
+          body="${REPORT:-The uptime check could not run. See the Actions log.}"
+          num=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label uptime --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh label create uptime --repo "$GITHUB_REPOSITORY" --color B60205 --description "Link page uptime check" 2>/dev/null || true
+            gh issue create --repo "$GITHUB_REPOSITORY" --label uptime \
+              --title "Link page is down" --body "$body"
+          fi
+          exit 1
+
+      # When the page is back up: close any open outage issue.
+      - name: Close outage issue
+        if: steps.check.outputs.up == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ steps.check.outputs.report }}
+        run: |
+          for num in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label uptime --json number --jq '.[].number'); do
+            gh issue close "$num" --repo "$GITHUB_REPOSITORY" --comment "Back up. $REPORT"
+          done
