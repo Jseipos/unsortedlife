@@ -19,7 +19,8 @@ Layout (Jessica, Dec 28 2026): a Home / Shop toggle, like a link-in-bio page.
         opens the whole list on Amazon; any list with photo items is a row that opens that list on the page.
   Each list opens as its own view (photo left, note right). Old links keep working: #organization, #puppy, #gifts,
   #her-list, #start-here, list slugs such as #bathroom, and item slugs such as #crate all land on the right view.
-  site.lead_section goes first in Shop, and site.lead_list goes first inside its section. Without JavaScript everything shows on one long page.
+  site.lead_section goes first in Shop, and site.lead_list goes first inside its section.
+  Phone first; from 820px wide the page opens up: four across on Home, two columns in Shop and in a list. Without JavaScript everything shows on one long page.
 """
 import json, os, re, sys, html
 
@@ -226,6 +227,30 @@ h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:24px;l
 .name{font-size:15px;font-weight:700;line-height:1.3}
 .note{font-size:14px;line-height:1.45;color:var(--muted)}
 footer{font-size:12.5px;line-height:1.5;color:var(--muted);text-align:center;padding-top:6px}
+@media (min-width:820px){
+.wrap{max-width:1040px;padding:36px 28px 56px;gap:28px}
+h1{font-size:40px}
+.tag{font-size:17px;max-width:600px}
+.disc{max-width:720px}
+.toggle{width:100%;max-width:440px;align-self:center}
+.mini{align-items:center}
+main,.view{gap:34px}
+h2{font-size:28px}
+.swipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;overflow:visible;margin:0;padding:0}
+.pick{flex:none}
+.hint{display:none}
+.grid2{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cap{font-size:15px}
+.btn.alt{align-self:center;padding:4px 32px}
+.shop section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+.shop section h2{grid-column:1/-1;font-size:24px}
+.bucket{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.bucket>.back,.bucket>div{grid-column:1/-1}
+.bucket>.back{justify-self:start}
+.bucket>.back.end{justify-self:center}
+.bucket h2{font-size:34px}
+.js .view.bucket.on{display:grid}
+}
 .js .toggle{display:grid}
 .js .view{display:none}
 .js .view.on{display:flex}
