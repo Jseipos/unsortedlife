@@ -619,43 +619,6 @@
      ]
     },
     {
-     "slug": "saturday-reset",
-     "title": "Saturday reset",
-     "intro": "Getting ready before I clean the house.",
-     "items": [
-      {
-       "name": "Marc Anthony Strictly Curls curl defining lotion",
-       "short": "Curl defining lotion",
-       "note": "For curls and humidity. 8.3 oz tube.",
-       "url": "https://www.amazon.com/dp/B000ZZQMCK?tag=unsortedlif08-20",
-       "photo": "curl defining lotion_a.jpg",
-       "match": [
-        "curl defining"
-       ]
-      },
-      {
-       "name": "Marc Anthony Strictly Curls Curl Envy cream",
-       "short": "Curl Envy cream",
-       "note": "For frizz, with avocado oil and shea butter. 6 oz tube.",
-       "url": "https://www.amazon.com/Marc-Anthony-Curl-Envy-Cream-Defining-Cream/dp/B003BMM336?th=1&linkCode=ll2&tag=unsortedlif08-20&linkId=770edd6fcf9e231b8514578dd4d5c044&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
-       "photo": "curl envy cream_a.jpg",
-       "match": [
-        "curl envy"
-       ]
-      },
-      {
-       "name": "Honest conditioning detangler, sweet orange vanilla",
-       "short": "Honest detangler",
-       "note": "A conditioning detangler spray. 4 oz bottle.",
-       "url": "https://www.amazon.com/Honest-Company-Detangler-Vanilla-Refresh/dp/B015HTJDDS?th=1&linkCode=ll2&tag=unsortedlif08-20&linkId=eec8695969ea0e690fa49e59739749a9&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
-       "photo": "honest detangler_a.jpg",
-       "match": [
-        "honest detangler"
-       ]
-      }
-     ]
-    },
-    {
      "slug": "closet",
      "title": "Closet and laundry",
      "intro": "The guest bed is not a closet anymore.",
@@ -828,6 +791,50 @@
     }
    ],
    "pin": "img/pin-home.jpg"
+  },
+  {
+   "slug": "hair-beauty",
+   "title": "Hair and beauty",
+   "intro": "",
+   "lists": [
+    {
+     "slug": "hair",
+     "title": "Hair",
+     "intro": "",
+     "items": [
+      {
+       "name": "Marc Anthony Strictly Curls curl defining lotion",
+       "short": "Curl defining lotion",
+       "note": "For curls and humidity. 8.3 oz tube.",
+       "url": "https://www.amazon.com/dp/B000ZZQMCK?tag=unsortedlif08-20",
+       "photo": "curl defining lotion_a.jpg",
+       "match": [
+        "curl defining"
+       ]
+      },
+      {
+       "name": "Marc Anthony Strictly Curls Curl Envy cream",
+       "short": "Curl Envy cream",
+       "note": "For frizz, with avocado oil and shea butter. 6 oz tube.",
+       "url": "https://www.amazon.com/Marc-Anthony-Curl-Envy-Cream-Defining-Cream/dp/B003BMM336?th=1&linkCode=ll2&tag=unsortedlif08-20&linkId=770edd6fcf9e231b8514578dd4d5c044&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+       "photo": "curl envy cream_a.jpg",
+       "match": [
+        "curl envy"
+       ]
+      },
+      {
+       "name": "Honest conditioning detangler, sweet orange vanilla",
+       "short": "Honest detangler",
+       "note": "A conditioning detangler spray. 4 oz bottle.",
+       "url": "https://www.amazon.com/Honest-Company-Detangler-Vanilla-Refresh/dp/B015HTJDDS?th=1&linkCode=ll2&tag=unsortedlif08-20&linkId=eec8695969ea0e690fa49e59739749a9&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+       "photo": "honest detangler_a.jpg",
+       "match": [
+        "honest detangler"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "slug": "gifts",
