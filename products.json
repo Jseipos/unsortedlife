@@ -615,7 +615,14 @@
        "match": [
         "mucinex"
        ]
-      },
+      }
+     ]
+    },
+    {
+     "slug": "saturday-reset",
+     "title": "Saturday reset",
+     "intro": "Getting ready before I clean the house.",
+     "items": [
       {
        "name": "Marc Anthony Strictly Curls curl defining lotion",
        "short": "Curl defining lotion",
