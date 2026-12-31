@@ -43,7 +43,7 @@
   "videos_title": "As seen in my videos",
   "videos_intro": "Saw it in a short or a pin? It's here.",
   "videos": [
-   {"title": "Air vent cleaning without a ladder: 4 tools", "short": "Dual action wipes", "btn": "The wipes"},
+   {"title": "Air vent cleaning: 4 tools I used", "short": "Dual action wipes", "btn": "The wipes"},
    {"title": "Puppy treats: 2 we stopped buying", "short": "Liver treats", "btn": "Liver treats"},
    {"title": "Over the door stuffed animal storage for a small kid room", "short": "Door organizer", "btn": "Door organizer"},
    {"title": "Rolling garment rack for people whose clean laundry lives on the guest bed", "short": "Garment rack", "btn": "Garment rack"}
@@ -395,7 +395,7 @@
       },
       {
        "name": "Swiffer heavy duty dusters with extendable pole",
-       "note": "How the air vents got done without a ladder.",
+       "note": "What I used on the air vents.",
        "url": "https://link.amazon/B02bBELZA",
        "photo": "Swiffer duster image.HEIC",
        "match": [
