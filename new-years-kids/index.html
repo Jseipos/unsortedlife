@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-guide="new-years-kids" data-edition="2026">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -113,6 +113,9 @@ h2{font-size:28px}
 .js body.in-bucket .mini{display:flex}
 
 .brandlink{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:21px;color:var(--accent-deep);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.edition{margin:0;font-size:15px;font-weight:700;padding:6px 16px;border-radius:999px;background:var(--accent-deep);color:var(--accent-ink)}
+.past{margin:0;font-size:16px;line-height:1.45;font-weight:700;max-width:600px;padding:14px 16px;border-radius:16px;background:var(--blush);color:#3b2f2a}
+.past[hidden]{display:none}
 .hero h1{max-width:13em;text-wrap:balance}
 .hero .tag{max-width:460px}
 .tile svg{width:100%;height:auto;display:block}
@@ -149,7 +152,9 @@ footer p{margin:0 0 6px}
 <div class="wrap">
 <header class="hero">
 <a class="brandlink" href="https://jseipos.github.io/unsortedlife/">The Unsorted Life</a>
+<p class="edition">2026 guide: Dec 31, 2026 and Jan 1, 2027</p>
 <h1>New Year's Eve with kids, Naples to Punta Gorda</h1>
+<p class="past" id="past" data-from="2027-01-02T00:00:00-05:00" hidden>These events have passed. Use this page for ideas, and check for new dates before you go. I will update it for next New Year's.</p>
 <p class="tag">It still counts if you do it at noon. Here is what is on around Collier, Lee and Charlotte counties, sorted by how much your people have left in the tank.</p>
 <p class="disc">Checked December 29, 2026, on the organizers' own pages. Plans change and weather happens, so tap through before you load the car. Every stop is labeled with its town and county.</p>
 </header>
@@ -178,5 +183,6 @@ footer p{margin:0 0 6px}
   if(location.hash)go(location.hash.slice(1));
 })();
 </script>
+<script>(function(){var p=document.getElementById('past');if(p&&Date.now()>=Date.parse(p.getAttribute('data-from')))p.hidden=false})()</script>
 </body>
 </html>
