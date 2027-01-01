@@ -837,6 +837,50 @@
    ]
   },
   {
+   "slug": "kids",
+   "title": "Kids",
+   "intro": "",
+   "lists": [
+    {
+     "slug": "toys",
+     "title": "Toys",
+     "intro": "",
+     "items": [
+      {
+       "name": "99 Nights in the Forest mystery plush",
+       "short": "99 Nights plush",
+       "note": "Ours turned out to be the bat. Mystery boxes, so yours may be a different character.",
+       "url": "https://link.amazon/B0jaWtAZc",
+       "photo": "99 nights bat plush_a.jpg",
+       "match": [
+        "99 nights"
+       ]
+      },
+      {
+       "name": "Aphmau MeeMeow mystery plush, Bakery series",
+       "short": "Aphmau Bakery plush",
+       "note": "The pink cat came from this box. Yours may be a different one.",
+       "url": "https://www.amazon.com/dp/B0GL9L67YL?tag=unsortedlif08-20",
+       "photo": "aphmau cats plush_a.jpg",
+       "match": [
+        "aphmau cats plush"
+       ]
+      },
+      {
+       "name": "Aphmau MeeMeow mystery plush, My Street series",
+       "short": "Aphmau My Street plush",
+       "note": "The blue cat came from this box. Yours may be a different one.",
+       "url": "https://www.amazon.com/dp/B0GL9WRC26?tag=unsortedlif08-20",
+       "photo": "aphmau cats hoodie up_a.jpg",
+       "match": [
+        "aphmau cats hoodie"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "slug": "gifts",
    "title": "Gift lists",
    "intro": "Wishes, not reviews. Only things I'd actually buy.",
@@ -1436,6 +1480,73 @@
      "amazon_list": "https://www.amazon.com/hz/wishlist/ls/2LGSMI851HUT2?tag=unsortedlif08-20",
      "limit": 6,
      "cover": "my own list cover.png"
+    },
+    {
+     "slug": "lego-flowers",
+     "title": "Lego flowers",
+     "intro": "They are so pretty, I just don't have a place for them.",
+     "items": [
+      {
+       "name": "LEGO Icons Bouquet of Roses 10328",
+       "short": "Lego roses",
+       "note": "Made for adults. The vase isn't included.",
+       "url": "https://www.amazon.com/dp/B0CGY4X222?tag=unsortedlif08-20",
+       "photo": "lego bouquet of roses_a.jpg",
+       "match": [
+        "lego bouquet of roses"
+       ]
+      },
+      {
+       "name": "LEGO Botanicals Bouquet of Pink Roses 10374",
+       "short": "Lego pink roses",
+       "note": "Made for adults.",
+       "url": "https://www.amazon.com/dp/B0DX3HTMV8?tag=unsortedlif08-20",
+       "photo": "lego bouquet of pink roses_a.jpg",
+       "match": [
+        "lego bouquet of pink roses"
+       ]
+      },
+      {
+       "name": "LEGO Botanicals Peace Lily 11504",
+       "short": "Lego peace lily",
+       "note": "Made for adults.",
+       "url": "https://www.amazon.com/dp/B0FMS4WZSY?tag=unsortedlif08-20",
+       "photo": "lego peace lily no shelf_a.jpg",
+       "match": [
+        "lego peace lily"
+       ]
+      },
+      {
+       "name": "LEGO Botanicals Magnolia Branches 11510",
+       "short": "Lego magnolia branches",
+       "note": "Made for adults.",
+       "url": "https://www.amazon.com/dp/B0FMYXHYBR?tag=unsortedlif08-20",
+       "photo": "lego magnolia branches no shelf_a.jpg",
+       "match": [
+        "lego magnolia"
+       ]
+      },
+      {
+       "name": "LEGO Icons Tiny Plants 10329",
+       "short": "Lego tiny plants",
+       "note": "Made for adults.",
+       "url": "https://www.amazon.com/dp/B0CDCL6Y5T?tag=unsortedlif08-20",
+       "photo": "lego tiny plants_a.jpg",
+       "match": [
+        "lego tiny plants"
+       ]
+      },
+      {
+       "name": "LEGO Botanicals Japanese Red Maple Bonsai Tree 10348",
+       "short": "Lego Japanese maple",
+       "note": "Made for adults.",
+       "url": "https://www.amazon.com/dp/B0DRW5DH6Q?tag=unsortedlif08-20",
+       "photo": "lego japanese maple_a.jpg",
+       "match": [
+        "lego japanese maple"
+       ]
+      }
+     ]
     }
    ],
    "pin": "img/pin-gifts.jpg"
